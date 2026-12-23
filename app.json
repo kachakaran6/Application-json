@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "updatedAt": "2026-11-09",
+  "updatedAt": "2026-12-23",
   "statusOptions": [
     "production",
     "published",
@@ -78,7 +78,7 @@
       "category": "Android utility & Document security",
       "tagline": "Offline document scanner and vault",
       "description": "Offline secure document storage application.",
-      "featured": false,
+      "featured": true,
       "year": "2025",
       "client": "Samyukt Proprietary",
       "stack": [
@@ -107,7 +107,7 @@
       "category": "Android utility & Audio engine",
       "tagline": "Modern offline music player",
       "description": "Modern music player for music lovers who want to listen offline.",
-      "featured": false,
+      "featured": true,
       "year": "2025",
       "client": "Samyukt Proprietary",
       "stack": [
@@ -191,7 +191,7 @@
       "packageName": "com.gymbuddy.application",
       "playStoreUrl": "https://play.google.com/store/apps/details?id=com.gymbuddy.application",
       "iconUrl": "/images/gymbuddy.png",
-      "status": "coming_soon",
+      "status": "production",
       "category": "Android utility & Fitness tracking",
       "tagline": "Workout routines & body measurement tracker",
       "description": "Monitor workouts, body measurements, fitness progress, and achieve your health goals.",
@@ -212,6 +212,35 @@
         "Accurate body circumference and muscle measurement logging",
         "Visual progress charts and milestone tracking",
         "Offline-first private fitness logging with zero server telemetry"
+      ]
+    },
+    {
+      "id": "app.mediaurl.applicaiton",
+      "appName": "ClipVault",
+      "packageName": "app.mediaurl.applicaiton",
+      "playStoreUrl": "https://play.google.com/store/apps/details?id=app.mediaurl.applicaiton",
+      "iconUrl": "/images/clipvault.png",
+      "status": "production",
+      "category": "Android utility & Media vault",
+      "tagline": "Private media utility and local video vault",
+      "description": "ClipVault is a sleek media utility and local vault designed to inspect direct media links, preview streams, organize, and archive personal media directly on your device without third-party tracking.",
+      "featured": true,
+      "year": "2026",
+      "client": "Samyukt Proprietary",
+      "stack": [
+        "Flutter",
+        "Dart",
+        "ExoPlayer",
+        "Local Storage"
+      ],
+      "services": [
+        "Mobile app",
+        "Software development"
+      ],
+      "highlights": [
+        "Direct media stream inspection and format selection",
+        "Integrated local media player with offline vault organization",
+        "Zero third-party tracking with private on-device storage"
       ]
     },
     {
@@ -423,6 +452,66 @@
       ]
     },
     {
+      "id": "breezy",
+      "name": "Breezy",
+      "slug": "breezy",
+      "url": "https://breezy.samast.pro/",
+      "iconUrl": "/images/breezy.svg",
+      "status": "production",
+      "category": "Web platform & Real-time sync",
+      "tagline": "Private, real-time cross-device sharing (zero sign-up)",
+      "description": "Private, real-time cross-device sharing workspace with zero sign-up. Create an instant space, pair via QR or 6-digit code, and sync text, links, code snippets, and files across devices.",
+      "featured": true,
+      "year": "2026",
+      "client": "Samyukt Proprietary",
+      "stack": [
+        "React",
+        "TypeScript",
+        "NestJS",
+        "Socket.IO",
+        "Tailwind CSS"
+      ],
+      "services": [
+        "Web development",
+        "Software development"
+      ],
+      "highlights": [
+        "Instant QR and 6-digit pairing codes with zero sign-up required",
+        "Real-time Socket.IO sync for text, links, code snippets, and files",
+        "Installable PWA with 24-hour auto-expiry and device revocation"
+      ]
+    },
+    {
+      "id": "imagescout",
+      "name": "ImageScout",
+      "slug": "imagescout",
+      "url": "https://imagescout.samyukt.pro/",
+      "iconUrl": "/images/imagescout.png",
+      "status": "production",
+      "category": "Web platform & Developer tools",
+      "tagline": "Website image extractor, inspector, and bulk asset downloader",
+      "description": "ImageScout is an asset extraction workbench for developers and designers. Scan accessible pages and stylesheets, classify and filter images, inspect dimensions, and bulk-download assets as a ZIP or JSON/CSV manifest.",
+      "featured": true,
+      "year": "2026",
+      "client": "Samyukt Proprietary",
+      "stack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Tailwind CSS",
+        "JSZip"
+      ],
+      "services": [
+        "Web development",
+        "Software development"
+      ],
+      "highlights": [
+        "Deep extraction across img, srcset, CSS backgrounds, SVGs, and meta tags",
+        "Smart asset classification and instant format/dimension filtering",
+        "One-click bulk ZIP archive export and JSON/CSV manifests"
+      ]
+    },
+    {
       "id": "samast_pages",
       "name": "Samast Pages",
       "slug": "samast-pages",
@@ -569,15 +658,15 @@
       ]
     },
     {
-      "id": "autoeod",
-      "name": "AutoEOD",
-      "slug": "autoeod",
-      "url": "https://autoeod.kachakaran.tech/",
-      "iconUrl": "/images/autoeod.svg",
+      "id": "wrapup",
+      "name": "Wrapup",
+      "slug": "wrapup",
+      "url": "https://wrapup.samyukt.pro/",
+      "iconUrl": "/images/wrapup.svg",
       "status": "production",
       "category": "AI automation & Productivity",
-      "tagline": "Automated end-of-day reporting platform for simplifying work updates",
-      "description": "AutoEOD — AI-powered daily EOD report generator. Automatically aggregates GitHub activity and generates clean, professional standup reports in seconds.",
+      "tagline": "Automated end-of-day reports written from your real work",
+      "description": "Wrapup writes your end-of-day update from your real GitHub commits, PRs, and daily work — and sends it to your manager automatically.",
       "featured": true,
       "year": "2025",
       "client": "Samyukt Proprietary",
@@ -589,13 +678,13 @@
         "GitHub API"
       ],
       "services": [
-        "AI automation",
+        "AI and automation",
         "Web development"
       ],
       "highlights": [
-        "One-click synchronization with GitHub repository activity",
-        "AI-generated executive summary bullets and standup notes",
-        "Customizable tone and formatting for Slack, email, and Jira"
+        "Automatic aggregation of daily GitHub commits and pull requests",
+        "AI-generated standup and end-of-day summaries in seconds",
+        "Scheduled delivery for managers, Slack, and email workflows"
       ]
     },
     {
